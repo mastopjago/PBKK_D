@@ -1,7 +1,7 @@
 # Week 14 - Ticketin: Aplikasi Pemesanan dan Pengelolaan Tiket dengan CodeIgniter 4
 
-**Nama**: Hosea Felix Sanjaya  
-**NRP**: 5025241177  
+**Nama**: Kayana Danendra Kawiswara  
+**NRP**: 5025231286  
 **Kelas**: PBKK D
 
 | | |
