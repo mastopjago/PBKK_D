@@ -1,7 +1,7 @@
 # Week 04 - Aplikasi Desktop Registrasi Mahasiswa (Avalonia)
 
-**Nama**: Hosea Felix Sanjaya  
-**NRP**: 5025241177  
+**Nama**: Kayana Danendra Kawiswara  
+**NRP**: 5025231286  
 **Kelas**: PBKK D
 
 ## 1. Tujuan
