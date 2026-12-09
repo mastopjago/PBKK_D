@@ -1,7 +1,7 @@
 # Week 12 - Melengkapi Toko Online ShopEase: Pengaturan Toko, Buku Alamat, dan Riwayat Pesanan
 
-**Nama**: Hosea Felix Sanjaya  
-**NRP**: 5025241177  
+**Nama**: Kayana Danendra Kawiswara  
+**NRP**: 5025231286  
 **Kelas**: PBKK D
 
 | | |
