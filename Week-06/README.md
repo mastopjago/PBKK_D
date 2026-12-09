@@ -1,7 +1,7 @@
 # Week 06 - Database SQL Server dan Aplikasi Desktop dengan ADO.NET
 
-**Nama**: Hosea Felix Sanjaya  
-**NRP**: 5025241177  
+**Nama**: Kayana Danendra Kawiswara  
+**NRP**: 5025231286  
 **Kelas**: PBKK D
 
 ## 1. Tujuan
