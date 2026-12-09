@@ -1,7 +1,7 @@
 # Week 10 - Routing, Controller, dan View CodeIgniter 4: Toko Online ShopEase
 
-**Nama**: Hosea Felix Sanjaya  
-**NRP**: 5025241177  
+**Nama**: Kayana Danendra Kawiswara  
+**NRP**: 5025231286  
 **Kelas**: PBKK D
 
 | | |
