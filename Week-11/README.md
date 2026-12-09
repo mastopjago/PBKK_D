@@ -1,7 +1,7 @@
 # Week 11 - Sistem Autentikasi CodeIgniter 4: ShopEase
 
-**Nama**: Hosea Felix Sanjaya  
-**NRP**: 5025241177  
+**Nama**: Kayana Danendra Kawiswara  
+**NRP**: 5025231286  
 **Kelas**: PBKK D
 
 | | |
