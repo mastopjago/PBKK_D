@@ -1,7 +1,7 @@
 # Week 05 - Registrasi Mahasiswa dengan MVVM dan MySQL
 
-**Nama**: Hosea Felix Sanjaya  
-**NRP**: 5025241177  
+**Nama**: Kayana Danendra Kawiswara  
+**NRP**: 5025231286  
 **Kelas**: PBKK D
 
 ## 1. Tujuan
